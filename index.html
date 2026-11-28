@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sethu very good AI — STEM answers for very curious minds.">
+  <title>Sethu very good AI — Science tutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#ask" aria-label="Sethu very good AI home">
+        <span class="brand-mark">S</span>
+        <span class="brand-copy">
+          <strong>Sethu very good AI</strong>
+          <small>SCIENCE TUTOR</small>
+        </span>
+      </a>
+
+      <a class="new-question-link" href="#ask"><span class="plus-icon">+</span> New question</a>
+
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="sidebar-nav" aria-label="Main navigation">
+        <a class="sidebar-link active" href="#ask"><span class="nav-symbol">◫</span> Ask tutor</a>
+        <a class="sidebar-link" href="#topics"><span class="nav-symbol">▤</span> Topic library</a>
+        <a class="sidebar-link" href="#about"><span class="nav-symbol">ⓘ</span> About the model</a>
+      </nav>
+
+      <div class="sidebar-divider"></div>
+      <div class="sidebar-label">SCIENCE LIBRARY</div>
+      <nav class="library-nav" aria-label="Science topic sections">
+        <a href="#physics">Physics <span>08</span></a>
+        <a href="#chemistry">Chemistry <span>05</span></a>
+        <a href="#biology">Biology <span>05</span></a>
+        <a href="#earth-space">Earth &amp; Space <span>02</span></a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <span class="status-dot"></span>
+        <div><strong>v8 science model</strong><small>Runs in your browser</small></div>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Workspace</span><span class="breadcrumb-slash">/</span><strong>Ask tutor</strong></div>
+        <a class="topbar-link" href="#about">About v8 <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <section id="ask" class="ask-section">
+        <div class="chat-column">
+          <div class="welcome-block">
+            <div class="eyebrow"><span class="eyebrow-line"></span> YOUR AI SCIENCE TUTOR</div>
+            <h1>STEM answers for<br><span>very curious minds.</span></h1>
+            <p class="welcome-copy">A focused space to explore physics, chemistry, biology, and the world beyond.</p>
+          </div>
+
+          <div class="chat-workspace">
+            <div class="assistant-intro">
+              <div class="assistant-avatar">S</div>
+              <div>
+                <strong>Sethu very good AI</strong>
+                <span>Science learning assistant</span>
+              </div>
+              <div class="model-pill"><span class="status-dot"></span> v8 model</div>
+            </div>
+
+            <p id="status" class="status-message" role="status">Loading the AI...</p>
+
+            <div class="composer">
+              <label class="visually-hidden" for="question">Ask a science question</label>
+              <textarea id="question" class="question-input" placeholder="Ask a science question" rows="3"></textarea>
+              <div class="composer-footer">
+                <span class="composer-hint">Explore a concept or ask how something works</span>
+                <button id="ask-button" class="ask-button" type="button">
+                  Ask <span aria-hidden="true">↑</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="answer-panel">
+              <div class="answer-heading">
+                <span class="answer-indicator"></span>
+                <span>RESPONSE</span>
+              </div>
+              <div id="answer" class="answer-box" aria-live="polite"></div>
+            </div>
+            <p class="privacy-note">Your questions are processed by v8 in this browser.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="topics" class="topics-section">
+        <div class="section-topline">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> KNOWLEDGE BASE</div>
+            <h2>Topic library</h2>
+            <p class="section-description">Explore the science areas covered by the tutor. Choose a topic to find a question to start with.</p>
+          </div>
+          <div class="topic-count"><strong>20</strong><span>LEARNING TOPICS</span></div>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-item"><strong>20</strong><span>Topics</span></div>
+          <div class="stat-item"><strong>4</strong><span>Science areas</span></div>
+          <div class="stat-item"><strong>533,000</strong><span>Practice conversations</span></div>
+          <div class="stat-item"><strong>25M</strong><span>Model parameters</span></div>
+        </div>
+
+        <div id="physics" class="science-category">
+          <div class="category-header"><div><span class="category-index">01</span><h3>Physics</h3></div><span class="category-total">08 TOPICS</span></div>
+          <div class="topic-grid">
+            <article class="topic-card"><span class="topic-number">01</span><div><h4>Newton's Laws &amp; Inertia</h4><p>Try: what is inertia</p></div></article>
+            <article class="topic-card"><span class="topic-number">02</span><div><h4>Friction &amp; Air Resistance</h4><p>Try: what is friction</p></div></article>
+            <article class="topic-card"><span class="topic-number">03</span><div><h4>Gravity</h4><p>Try: why do things fall</p></div></article>
+            <article class="topic-card"><span class="topic-number">04</span><div><h4>Magnetism</h4><p>Try: how does a compass work</p></div></article>
+            <article class="topic-card"><span class="topic-number">05</span><div><h4>Electricity &amp; Circuits</h4><p>Try: what is a series circuit</p></div></article>
+            <article class="topic-card"><span class="topic-number">06</span><div><h4>Light &amp; Optics</h4><p>Try: how do mirrors work</p></div></article>
+            <article class="topic-card"><span class="topic-number">07</span><div><h4>Sound &amp; Waves</h4><p>Try: what is an echo</p></div></article>
+            <article class="topic-card"><span class="topic-number">08</span><div><h4>Heat &amp; Temperature</h4><p>Try: why do metal spoons get hot</p></div></article>
+          </div>
+        </div>
+
+        <div id="chemistry" class="science-category">
+          <div class="category-header"><div><span class="category-index">02</span><h3>Chemistry</h3></div><span class="category-total">05 TOPICS</span></div>
+          <div class="topic-grid">
+            <article class="topic-card"><span class="topic-number">01</span><div><h4>States of Matter</h4><p>Try: what is melting</p></div></article>
+            <article class="topic-card"><span class="topic-number">02</span><div><h4>Atoms &amp; the Periodic Table</h4><p>Try: what is the periodic table</p></div></article>
+            <article class="topic-card"><span class="topic-number">03</span><div><h4>Chemical Reactions</h4><p>Try: what is combustion</p></div></article>
+            <article class="topic-card"><span class="topic-number">04</span><div><h4>Acids &amp; Bases</h4><p>Try: what happens when you mix vinegar and baking soda</p></div></article>
+            <article class="topic-card"><span class="topic-number">05</span><div><h4>Mixtures &amp; Separation</h4><p>Try: what is distillation</p></div></article>
+          </div>
+        </div>
+
+        <div id="biology" class="science-category">
+          <div class="category-header"><div><span class="category-index">03</span><h3>Biology</h3></div><span class="category-total">05 TOPICS</span></div>
+          <div class="topic-grid">
+            <article class="topic-card"><span class="topic-number">01</span><div><h4>Cells &amp; Microscopes</h4><p>Try: what does the nucleus do</p></div></article>
+            <article class="topic-card"><span class="topic-number">02</span><div><h4>Human Body Systems</h4><p>Try: what does the heart do</p></div></article>
+            <article class="topic-card"><span class="topic-number">03</span><div><h4>Plants &amp; Photosynthesis</h4><p>Try: what is photosynthesis</p></div></article>
+            <article class="topic-card"><span class="topic-number">04</span><div><h4>Genetics &amp; Inheritance</h4><p>Try: what are genes</p></div></article>
+            <article class="topic-card"><span class="topic-number">05</span><div><h4>Ecosystems &amp; Food Chains</h4><p>Try: what is a habitat</p></div></article>
+          </div>
+        </div>
+
+        <div id="earth-space" class="science-category">
+          <div class="category-header"><div><span class="category-index">04</span><h3>Earth &amp; Space</h3></div><span class="category-total">02 TOPICS</span></div>
+          <div class="topic-grid">
+            <article class="topic-card"><span class="topic-number">01</span><div><h4>Rocks &amp; the Water Cycle</h4><p>Try: what is the water cycle</p></div></article>
+            <article class="topic-card"><span class="topic-number">02</span><div><h4>The Solar System</h4><p>Try: what is the moon</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="eyebrow"><span class="eyebrow-line"></span> ABOUT THE TUTOR</div>
+        <h2>A simple model, built for curiosity.</h2>
+        <p class="about-lead">v8 is designed to make exploring science feel direct and accessible, with the model running locally inside your browser.</p>
+        <div class="process-list">
+          <div class="process-step"><span>01</span><strong>You ask a question</strong><p>Enter a science question in the tutor.</p></div>
+          <div class="process-step"><span>02</span><strong>v8 thinks inside your browser</strong><p>The model processes your prompt locally in the page.</p></div>
+          <div class="process-step"><span>03</span><strong>The answer appears word by word</strong><p>Read the response as it is generated.</p></div>
+        </div>
+        <p class="model-disclaimer">v8 is a small model trained from scratch in class, so it can make mistakes. Check important facts.</p>
+      </section>
+
+      <footer class="site-footer">
+        <div><span>Designed and built by</span> <strong>Sethu De Silva</strong></div>
+        <div>Powered by v8, a 25-million-parameter language model</div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="https://kkmayank1983.github.io/ai-tutor-v8/v8.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
